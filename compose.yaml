@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    container_name: image-tagger
+    volumes:
+      - ./app:/app
+    ports:
+      - "7860:7860"
+    restart: unless-stopped
