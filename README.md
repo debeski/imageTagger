@@ -1,5 +1,7 @@
 # Image Tagger 📸 v0.1.2
 
+`Image Tagger has been discontinued, and is instead now offered as a main plugin in DNgine Desktop Plugin App.`
+
 <p align="center">
   <strong>Lightweight desktop app for batch-tagging images with a stylish glassmorphic watermark.</strong>
 </p>
